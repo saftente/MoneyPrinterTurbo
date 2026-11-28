@@ -55,4 +55,4 @@ Studie 3: Teilnehmende einer Gruppendiskussion überschätzten, wie stark ihre p
 
 **TikTok-Caption:** Du stolperst und denkst, alle haben's gesehen? 👀 In einem Experiment schätzten Leute 46 %, tatsächlich waren es 23 %. Das ist der Spotlight-Effekt, und so entsteht er. #psychologie #spotlighteffekt #selbstbewusstsein #wissen #lernenmittiktok
 
-**YouTube-Shorts-Titel (77 Zeichen):** Niemand achtet so sehr auf dich, wie du denkst 👀 #psychologie #shorts
+**YouTube-Shorts-Titel (69 Zeichen):** Niemand achtet so sehr auf dich, wie du denkst 👀 #psychologie #shorts
