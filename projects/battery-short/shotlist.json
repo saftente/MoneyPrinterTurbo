@@ -1,0 +1,21 @@
+[
+  {"id": 1, "start": 0.0, "end": 4.84, "line": "Dein Handyakku fällt gefühlt innerhalb weniger Minuten von 100 auf 90 Prozent.", "visual": "anim:hook_fast", "queries": []},
+  {"id": 2, "start": 4.84, "end": 8.08, "line": "Aber die letzten 5 Prozent halten eine halbe Ewigkeit.", "visual": "anim:hook_slow", "queries": []},
+  {"id": 3, "start": 8.08, "end": 9.82, "line": "Warum eigentlich?", "visual": "anim:why", "queries": []},
+  {"id": 4, "start": 9.82, "end": 12.23, "line": "Dein Handy kann die Restenergie nicht direkt messen.", "visual": "anim:no_measure", "queries": []},
+  {"id": 5, "start": 12.23, "end": 13.7, "line": "Ein kleiner Chip schätzt sie:", "visual": "anim:chip", "queries": []},
+  {"id": 6, "start": 13.7, "end": 16.4, "line": "Er zählt, wie viel Strom fließt, und misst die Spannung.", "visual": "anim:count", "queries": []},
+  {"id": 7, "start": 16.4, "end": 21.18, "line": "Das Problem: Die Spannung eines Lithium-Ionen-Akkus ändert sich über weite Strecken nur wenig,", "visual": "anim:curve", "queries": []},
+  {"id": 8, "start": 21.18, "end": 23.86, "line": "und schon Kälte oder hohe Last lassen sie einsacken.", "visual": "anim:sag", "queries": []},
+  {"id": 9, "start": 23.86, "end": 26.96, "line": "Die Schätzung ist also unsicher, und der Chip muss immer wieder nachkorrigieren.", "visual": "anim:correct", "queries": []},
+  {"id": 10, "start": 26.96, "end": 30.08, "line": "Deshalb sinkt die Anzeige mal schneller, mal langsamer.", "visual": "anim:uneven", "queries": []},
+  {"id": 11, "start": 30.08, "end": 35.22, "line": "Und ein alter Akku fasst weniger: Hundert Prozent sind dann einfach weniger Energie.", "visual": "anim:aging", "queries": []},
+  {"id": 12, "start": 35.22, "end": 38.2, "line": "Die letzten Prozente halten also nicht grundsätzlich länger.", "visual": "anim:not_longer", "queries": []},
+  {"id": 13, "start": 38.2, "end": 40.22, "line": "Aber du nutzt dein Handy anders:", "visual": "anim:behaviour", "queries": []},
+  {"id": 14, "start": 40.22, "end": 47.48, "line": "In einer Studie mit über 2.000 Nutzern spürten die meisten ab etwa 20 Prozent Akku-Angst und verzichteten eher auf Videos.", "visual": "anim:study", "queries": []},
+  {"id": 15, "start": 47.48, "end": 53.3, "line": "Und der Energiesparmodus dimmt das Display, stoppt Hintergrund-Aktualisierungen und schaltet oft 5G ab.", "visual": "anim:saver", "queries": []},
+  {"id": 16, "start": 53.3, "end": 57.3, "line": "Weniger Verbrauch heißt: Jedes Prozent hält länger.", "visual": "anim:per_percent", "queries": []},
+  {"id": 17, "start": 57.3, "end": 64.9, "line": "Manchmal passiert sogar das Gegenteil: Bei Kälte oder altem Akku kann sich ein Handy bei niedrigem Akkustand plötzlich ausschalten.", "visual": "anim:shutdown", "queries": []},
+  {"id": 18, "start": 64.9, "end": 67.96, "line": "Wie genau die Anzeige rechnet, hängt vom Hersteller ab.", "visual": "anim:makers", "queries": []},
+  {"id": 19, "start": 67.96, "end": 71.88, "line": "Hält bei dir der letzte Prozent Akku auch gefühlt am längsten?", "visual": "anim:question", "queries": []}
+]
