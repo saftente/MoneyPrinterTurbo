@@ -1,0 +1,22 @@
+[
+  {"id": 1, "start": 0.0, "end": 2.58, "line": "Du stolperst vor anderen Menschen", "visual": "anim:trip", "queries": []},
+  {"id": 2, "start": 2.58, "end": 4.79, "line": "und denkst, jeder hat es bemerkt.", "visual": "anim:all_eyes", "queries": []},
+  {"id": 3, "start": 4.79, "end": 8.57, "line": "Doch dein Gehirn überschätzt wahrscheinlich, wie sehr andere auf dich achten.", "visual": "anim:reality", "queries": []},
+  {"id": 4, "start": 8.57, "end": 10.68, "line": "Das nennt sich Spotlight-Effekt:", "visual": "anim:term", "queries": []},
+  {"id": 5, "start": 10.68, "end": 13.64, "line": "Wir fühlen uns, als stünden wir im Scheinwerferlicht.", "visual": "anim:spotlight", "queries": []},
+  {"id": 6, "start": 13.64, "end": 16.32, "line": "Forscher ließen Studierende ein peinliches T-Shirt tragen", "visual": "anim:shirt_on", "queries": []},
+  {"id": 7, "start": 16.32, "end": 18.62, "line": "und kurz einen Raum mit anderen betreten.", "visual": "anim:room", "queries": []},
+  {"id": 8, "start": 18.62, "end": 23.18, "line": "Die Träger schätzten: 46 Prozent konnten sagen, wer auf dem Shirt war.", "visual": "anim:estimate", "queries": []},
+  {"id": 9, "start": 23.18, "end": 27.32, "line": "Tatsächlich waren es 23 Prozent, nur halb so viele.", "visual": "anim:actual", "queries": []},
+  {"id": 10, "start": 27.32, "end": 31.46, "line": "Warum? Für dich ist der Moment riesig, du erlebst ihn von innen.", "visual": "anim:inside", "queries": []},
+  {"id": 11, "start": 31.46, "end": 36.04, "line": "Dein Gehirn nimmt dieses Gefühl als Ausgangspunkt und schätzt dann, wie es für andere aussieht.", "visual": "anim:anchor", "queries": []},
+  {"id": 12, "start": 36.04, "end": 40.04, "line": "Es weiß zwar, dass andere weniger aufpassen, korrigiert aber nicht genug.", "visual": "anim:adjust", "queries": []},
+  {"id": 13, "start": 40.04, "end": 45.26, "line": "Das zeigte auch ein weiteres Experiment: Wer das Shirt schon 15 Minuten trug, bevor er reinging,", "visual": "anim:delay", "queries": []},
+  {"id": 14, "start": 45.26, "end": 48.62, "line": "schätzte nur noch 37 statt 51 Prozent.", "visual": "anim:delay_result", "queries": []},
+  {"id": 15, "start": 48.62, "end": 55.04, "line": "Und die anderen? Die stecken in ihrem eigenen Kopf: im Gespräch, am Handy, bei ihren eigenen Sorgen.", "visual": "anim:others", "queries": []},
+  {"id": 16, "start": 55.04, "end": 56.92, "line": "Unbemerkt bleibt also nicht alles.", "visual": "anim:some_notice", "queries": []},
+  {"id": 17, "start": 56.92, "end": 60.88, "line": "Aber wer etwas bemerkt, urteilt meist milder, als du denkst.", "visual": "anim:milder", "queries": []},
+  {"id": 18, "start": 60.88, "end": 63.84, "line": "Gut zu wissen, wenn dir das nächste Mal etwas Peinliches passiert.", "visual": "anim:calm", "queries": []},
+  {"id": 19, "start": 63.84, "end": 66.46, "line": "Du bist der Mittelpunkt deiner eigenen Wahrnehmung,", "visual": "anim:own_center", "queries": []},
+  {"id": 20, "start": 66.46, "end": 70.93, "line": "aber nicht automatisch der Mittelpunkt der Wahrnehmung anderer.", "visual": "anim:many_centers", "queries": []}
+]
