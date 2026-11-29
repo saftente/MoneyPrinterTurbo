@@ -1,0 +1,23 @@
+[
+  {"id": 1, "start": 0.0, "end": 0.98, "line": "Du gehst in die Küche", "visual": "anim:walk_to_kitchen", "queries": []},
+  {"id": 2, "start": 0.98, "end": 3.8, "line": "und hast plötzlich vergessen, was du dort eigentlich wolltest.", "visual": "anim:forgot", "queries": []},
+  {"id": 3, "start": 3.8, "end": 6.88, "line": "Schuld daran könnte ausgerechnet die Tür sein.", "visual": "anim:door_blame", "queries": []},
+  {"id": 4, "start": 6.88, "end": 9.9, "line": "Das nennt sich Doorway-Effekt.", "visual": "anim:term", "queries": []},
+  {"id": 5, "start": 9.9, "end": 12.8, "line": "Dein Gehirn speichert Erlebtes nicht als Endlosfilm,", "visual": "anim:film", "queries": []},
+  {"id": 6, "start": 12.8, "end": 15.72, "line": "sondern in Abschnitten, wie Szenen einer Serie.", "visual": "anim:episodes", "queries": []},
+  {"id": 7, "start": 15.72, "end": 18.66, "line": "Wo eine Szene endet, liegt eine Ereignisgrenze.", "visual": "anim:boundary", "queries": []},
+  {"id": 8, "start": 18.66, "end": 23.16, "line": "Und eine Tür ist so eine Grenze: neuer Raum, neue Situation.", "visual": "anim:door_boundary", "queries": []},
+  {"id": 9, "start": 23.16, "end": 27.58, "line": "Dein Gehirn baut ein neues Situationsmodell auf, um sich schnell auf die neue Lage einzustellen.", "visual": "anim:new_model", "queries": []},
+  {"id": 10, "start": 27.58, "end": 30.37, "line": "Die Absicht von eben ist dabei nicht gelöscht.", "visual": "anim:not_deleted", "queries": []},
+  {"id": 11, "start": 30.37, "end": 34.18, "line": "Sie steckt im alten Abschnitt und ist deshalb schwerer abrufbar.", "visual": "anim:old_episode", "queries": []},
+  {"id": 12, "start": 34.18, "end": 37.68, "line": "Der Psychologe Gabriel Radvansky hat das getestet:", "visual": "anim:radvansky", "queries": []},
+  {"id": 13, "start": 37.68, "end": 43.16, "line": "Versuchspersonen trugen Gegenstände von Tisch zu Tisch, mal im selben Raum, mal durch eine Tür.", "visual": "anim:experiment", "queries": []},
+  {"id": 14, "start": 43.16, "end": 47.02, "line": "Nach der Tür machten sie mehr Fehler, obwohl der Weg gleich lang war.", "visual": "anim:result", "queries": []},
+  {"id": 15, "start": 47.02, "end": 50.98, "line": "In einer anderen Studie reichte sogar eine nur vorgestellte Tür.", "visual": "anim:imagined", "queries": []},
+  {"id": 16, "start": 50.98, "end": 56.18, "line": "Aber: Eine neuere Studie fand den Effekt in vier Experimenten nicht zuverlässig,", "visual": "anim:replication", "queries": []},
+  {"id": 17, "start": 56.18, "end": 58.74, "line": "nur unter zusätzlicher Gedächtnisbelastung.", "visual": "anim:load", "queries": []},
+  {"id": 18, "start": 58.74, "end": 62.22, "line": "Die Tür ist also kein Löschknopf, eher ein Stolperstein.", "visual": "anim:stumbling_block", "queries": []},
+  {"id": 19, "start": 62.22, "end": 66.26, "line": "Und zurückgehen? In Radvanskys Experiment brachte das nichts.", "visual": "anim:go_back", "queries": []},
+  {"id": 20, "start": 66.26, "end": 69.98, "line": "Helfen kann aber ein Hinweis von vorhin, zum Beispiel das leere Glas.", "visual": "anim:cue", "queries": []},
+  {"id": 21, "start": 69.98, "end": 73.18, "line": "Ach ja: Wasser holen!", "visual": "anim:remember", "queries": []}
+]
